@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Elite</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #111;
+      color: #fff;
+    }
+
+    header {
+      background: #000;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: gold;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    .hero {
+      height: 80vh;
+      background: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438') center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      background: rgba(0,0,0,0.6);
+      padding: 10px;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: gold;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .services {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+    }
+
+    .card h3 {
+      color: gold;
+    }
+
+    .booking form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .booking input, .booking select {
+      margin: 10px 0;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #000;
+      padding: 20px;
+      text-align: center;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Barbearia Elite</h1>
+  <nav>
+    <a href="#servicos">Serviços</a>
+    <a href="#agendamento">Agendar</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Estilo e precisão para o homem moderno</h2>
+  <a href="#agendamento" class="btn">Agendar Agora</a>
+</section>
+
+<section id="servicos">
+  <h2>Serviços</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Corte</h3>
+      <p>R$ 40</p>
+      <p>30 min</p>
+    </div>
+    <div class="card">
+      <h3>Barba</h3>
+      <p>R$ 30</p>
+      <p>20 min</p>
+    </div>
+    <div class="card">
+      <h3>Combo</h3>
+      <p>R$ 65</p>
+      <p>50 min</p>
+    </div>
+  </div>
+</section>
+
+<section id="agendamento" class="booking">
+  <h2>Agendar Horário</h2>
+  <form>
+    <input type="text" placeholder="Seu nome" required>
+    
+    <select required>
+      <option value="">Escolha o serviço</option>
+      <option>Corte</option>
+      <option>Barba</option>
+      <option>Combo</option>
+    </select>
+
+    <input type="date" required>
+    <input type="time" required>
+
+    <button class="btn">Confirmar Agendamento</button>
+  </form>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p>📍 Rua Exemplo, 123</p>
+  <p>📞 (11) 99999-9999</p>
+  <p>💬 WhatsApp disponível</p>
+</section>
+
+<footer>
+  <p>© 2026 Barbearia Elite - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
